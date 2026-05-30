@@ -1,0 +1,51 @@
+{
+  "name": "reapi-sdk",
+  "version": "0.1.0",
+  "description": "OpenAI-compatible SDK for the reAPI gateway (https://reapi.ai). Use the OpenAI client you already know, pointed at reAPI.",
+  "keywords": [
+    "reapi",
+    "openai",
+    "openai-compatible",
+    "llm",
+    "ai-gateway",
+    "chat-completions",
+    "sdk"
+  ],
+  "homepage": "https://reapi.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reAPIAI/reapi-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/reAPIAI/reapi-sdk/issues"
+  },
+  "license": "MIT",
+  "author": "reAPI (https://reapi.ai)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "openai": "^6.39.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
